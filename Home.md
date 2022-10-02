@@ -11,6 +11,11 @@ I had some messy books but once I started working with other people I moved all 
 ## Others Bets 
 <img width="1524" alt="Screen Shot 2022-10-02 at 12 35 47 PM" src="https://user-images.githubusercontent.com/60042005/193465467-96716b08-5b16-4816-b63b-cda3662467c6.png">
 
+## V1
+<img width="585" alt="Screen Shot 2022-10-02 at 1 03 36 PM" src="https://user-images.githubusercontent.com/60042005/193466723-f179aac5-ba80-49e2-86fd-1197eef25a25.png">
+<img width="522" alt="Screen Shot 2022-10-02 at 1 05 22 PM" src="https://user-images.githubusercontent.com/60042005/193466748-04f53822-710c-4f5f-a46e-df131919d686.png">
+<img width="637" alt="Screen Shot 2022-10-02 at 1 06 15 PM" src="https://user-images.githubusercontent.com/60042005/193466833-3aeef907-9acb-4a8c-91aa-daf0c815911b.png">
+
 # Friends Book Keeping
 [Friend Balance Sheet](https://docs.google.com/spreadsheets/d/1z9pAYkuJNOW4IPaL5rOwNqQ7URvcuEIBb4d6WjOaQMo/edit?usp=sharing)
 
