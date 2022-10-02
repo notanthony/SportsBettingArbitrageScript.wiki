@@ -7,7 +7,8 @@ I had some messy books but once I started working with other people I moved all 
 Note: All the numbers are real but the matches are randomized 
 
 ## My Bets 
-<img width="1130" alt="Screen Shot 2022-10-02 at 1 13 13 PM" src="https://user-images.githubusercontent.com/60042005/193467067-49133250-d3d9-4b68-875c-c316e93c2c0a.png">
+
+<img width="1798" alt="Screen Shot 2022-10-02 at 1 14 02 PM" src="https://user-images.githubusercontent.com/60042005/193467093-b281b609-e9bc-4cda-b08e-37cf2ab54015.png">
 
 ## Others Bets 
 <img width="1526" alt="Screen Shot 2022-10-02 at 1 13 25 PM" src="https://user-images.githubusercontent.com/60042005/193467062-9631d23d-d0de-4e99-96d8-8115e822f3bf.png">
