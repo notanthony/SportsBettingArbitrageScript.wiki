@@ -4,7 +4,7 @@
 
 I had some messy books but once I started working with other people I moved all my book keeping to google sheets. I have a few sheets just to keep track of the sites I have used with people and bonuses I received that I have yet to claim (ex. 100$ free bet expiring Sept 29). Heres some of the more "interesting" accounting I did.
 
-Note: All the numbers are real bets but the matches are random
+Note: All the numbers are real but the matches are randomized 
 
 ## My Bets 
 
