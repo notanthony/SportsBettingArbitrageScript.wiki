@@ -20,11 +20,11 @@ Note: All the numbers are real but the matches are randomized
 
 <img width="585" alt="Screen Shot 2022-10-02 at 1 03 36 PM" src="https://user-images.githubusercontent.com/60042005/193466723-f179aac5-ba80-49e2-86fd-1197eef25a25.png">
 
-### Bets
+### Money
 
 <img width="522" alt="Screen Shot 2022-10-02 at 1 05 22 PM" src="https://user-images.githubusercontent.com/60042005/193466748-04f53822-710c-4f5f-a46e-df131919d686.png">
 
-### Money
+### Bets
 
 <img width="637" alt="Screen Shot 2022-10-02 at 1 06 15 PM" src="https://user-images.githubusercontent.com/60042005/193466833-3aeef907-9acb-4a8c-91aa-daf0c815911b.png">
 
