@@ -7,11 +7,11 @@ I had some messy books but once I started working with other people I moved all 
 Note: All the numbers are real but the matches are randomized 
 
 ## My Bets 
-
-<img width="1786" alt="Screen Shot 2022-10-02 at 12 28 50 PM" src="https://user-images.githubusercontent.com/60042005/193465178-c69a9b23-6e38-4449-be88-144ee86cb7a7.png">
+<img width="1130" alt="Screen Shot 2022-10-02 at 1 13 13 PM" src="https://user-images.githubusercontent.com/60042005/193467067-49133250-d3d9-4b68-875c-c316e93c2c0a.png">
 
 ## Others Bets 
-<img width="1524" alt="Screen Shot 2022-10-02 at 12 35 47 PM" src="https://user-images.githubusercontent.com/60042005/193465467-96716b08-5b16-4816-b63b-cda3662467c6.png">
+<img width="1526" alt="Screen Shot 2022-10-02 at 1 13 25 PM" src="https://user-images.githubusercontent.com/60042005/193467062-9631d23d-d0de-4e99-96d8-8115e822f3bf.png">
+
 
 ## V1
 <img width="585" alt="Screen Shot 2022-10-02 at 1 03 36 PM" src="https://user-images.githubusercontent.com/60042005/193466723-f179aac5-ba80-49e2-86fd-1197eef25a25.png">
