@@ -2,7 +2,7 @@
 
 [Balance Sheet V2](https://docs.google.com/spreadsheets/d/1zzYqxqa5e2MyFEydiM4NlSFI7o_BHXV2OyxHdKXOwzc/edit?usp=sharing)
 
-I had some messy books but once I started working with other people I moved all my book keeping to google sheets. I have a few sheets just to keep track of the sites I have used with people and bonuses I received that I have yet to claim (ex. 100$ free bet expiring Sept 29). Heres some of the more "interesting" accounting I did.
+I had some messy books (see V1) but once I started working with other people I moved all my book keeping to google sheets. 
 
 Note: Most of the numbers in the Amount Column, Spent Column, Profit Column, and Friend Balance sheet are real, the rest of the info is randomized
 
