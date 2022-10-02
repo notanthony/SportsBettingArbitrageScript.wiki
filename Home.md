@@ -4,7 +4,7 @@
 
 I had some messy books (see V1) but once I started working with other people I moved all my book keeping to google sheets. 
 
-Note: Most of the numbers in the Amount Column, Spent Column, Profit Column, and Friend Balance sheet are real, the rest of the info is randomized
+Note: Most of the numbers in the Amount column, Spent column, Profit column, and Friend Balance sheet are real, the rest of the info is randomized
 
 ## My Bets 
 
