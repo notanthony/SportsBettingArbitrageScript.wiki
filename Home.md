@@ -1,5 +1,7 @@
 # My Book Keeping
 
+[Balance Sheet V2](https://docs.google.com/spreadsheets/d/1zzYqxqa5e2MyFEydiM4NlSFI7o_BHXV2OyxHdKXOwzc/edit?usp=sharing)
+
 I had some messy books but once I started working with other people I moved all my book keeping to google sheets. I have a few sheets just to keep track of the sites I have used with people and bonuses I received that I have yet to claim (ex. 100$ free bet expiring Sept 29). Heres some of the more "interesting" accounting I did.
 
 ## My Bets 
@@ -10,7 +12,7 @@ I had some messy books but once I started working with other people I moved all 
 <img width="1524" alt="Screen Shot 2022-10-02 at 12 35 47 PM" src="https://user-images.githubusercontent.com/60042005/193465467-96716b08-5b16-4816-b63b-cda3662467c6.png">
 
 # Friends Book Keeping
-[Balance Sheet](https://docs.google.com/spreadsheets/d/1z9pAYkuJNOW4IPaL5rOwNqQ7URvcuEIBb4d6WjOaQMo/edit?usp=sharing)
+[Friend Balance Sheet](https://docs.google.com/spreadsheets/d/1z9pAYkuJNOW4IPaL5rOwNqQ7URvcuEIBb4d6WjOaQMo/edit?usp=sharing)
 
 [Bets Page V1](https://docs.google.com/spreadsheets/d/1LjiBvs169sdOB2MT1myKCHtCy2upm-cr6Pe5dfCh42E/edit#gid=159740132)
 
