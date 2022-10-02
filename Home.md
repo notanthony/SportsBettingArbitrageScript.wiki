@@ -11,6 +11,7 @@ I had some messy books but once I started working with other people I moved all 
 
 # Friends Book Keeping
 [Balance Sheet](https://docs.google.com/spreadsheets/d/1z9pAYkuJNOW4IPaL5rOwNqQ7URvcuEIBb4d6WjOaQMo/edit?usp=sharing)
+
 [Bets Page V1](https://docs.google.com/spreadsheets/d/1LjiBvs169sdOB2MT1myKCHtCy2upm-cr6Pe5dfCh42E/edit#gid=159740132)
 
 ## Friends Balance Sheet
